@@ -31,8 +31,24 @@ Our results establish 2DGS as a viable multimodal substrate, highlighting a path
 
 ---
 
+## 📦 Code
+
+### GS-Fitting Pipeline
+Parallelized 2D Gaussian Splatting fitting pipeline that converts images into compact Gaussian
+representations, with structured initialization and batched CUDA kernels.
+
+➡️ **[GS-Fitting-pipeline/README.md](GS-Fitting-pipeline/README.md)** — setup, CUDA compilation, and an
+end-to-end image-fitting example.
+
+### GS-CLIP
+🚧 **[Coming soon]** — CLIP adaptation for 2DGS: the splat-aware stem, training recipes, and
+zero-shot evaluation.
+
+---
+
 ## 📢 News
-- 🚧 **[Coming soon]** Code, models, and datasets
+- ✅ **GS-Fitting pipeline** released
+- 🚧 **[Coming soon]** GS-CLIP models and datasets
 
 ---
 
@@ -44,3 +60,4 @@ Our results establish 2DGS as a viable multimodal substrate, highlighting a path
   journal={arXiv preprint arXiv:2509.22615},
   year={2025}
 }
+```

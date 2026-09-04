@@ -1,0 +1,15 @@
+braceexpand
+constriction
+jaxtyping
+ninja
+numpy
+pandas
+pillow
+pytorch-msssim
+PyYAML
+rich
+torch
+torchvision
+tqdm
+vector-quantize-pytorch
+webdataset

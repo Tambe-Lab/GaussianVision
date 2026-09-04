@@ -1,0 +1,32 @@
+# Byte-compiled / cached Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build artifacts (CUDA extension)
+build/
+dist/
+*.egg-info/
+*.so
+*.o
+*.a
+
+# Environments
+.venv/
+venv/
+env/
+
+# Large example data (exceeds GitHub's 100MB file limit -- host externally)
+example_tar/
+*.tar
+
+# Training outputs
+logs/
+outputs/
+wandb/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
